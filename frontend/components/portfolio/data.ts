@@ -36,7 +36,7 @@ export const PROFILE = {
     // Keep this only if you actually use it professionally.
     x: "https://x.com/jgp.dev",
 
-    resume: "/Resume.pdf",
+    resume: "/John_Paul_Resume_Grad.pdf",
     location: "Harrisonburg, VA",
 };
 
@@ -52,7 +52,7 @@ export const NAV_SECTIONS = [
 
 export const SKILL_GROUPS = [
     {
-        category: "Languages",
+        category: "Programming Languages",
         items: [
             "TypeScript",
             "JavaScript",
@@ -60,48 +60,76 @@ export const SKILL_GROUPS = [
             "C",
             "Java",
             "SQL",
-            "HTML/CSS",
         ],
     },
     {
-        category: "Frameworks & Libraries",
+        category: "Frontend Development",
         items: [
             "React",
             "Next.js",
-            "Express.js",
-            "Node.js",
+            "HTML",
+            "CSS",
             "Tailwind CSS",
+        ],
+    },
+    {
+        category: "Backend Development",
+        items: [
+            "Node.js",
+            "Express",
+            "REST APIs",
+            "Authentication",
+            "Authorization",
             "Zod",
         ],
     },
     {
-        category: "Data & Authentication",
+        category: "Databases",
         items: [
             "PostgreSQL",
-            "Supabase Auth",
-            "SQLite",
+            "Relational Modeling",
+            "Supabase",
         ],
     },
     {
-        category: "Infrastructure & Tools",
+        category: "Infrastructure & DevOps",
         items: [
             "Docker",
             "Portainer",
             "Cloudflare",
+            "Linux",
             "Git",
             "GitHub",
-            "Linux",
         ],
     },
     {
-        category: "Systems",
+        category: "Systems Engineering",
         items: [
-            "Linux/POSIX",
+            "POSIX",
             "Processes",
             "Signals",
-            "Networking & Sockets",
             "Virtual Memory",
-            "x86/x86-64 Assembly",
+            "Concurrency",
+            "Sockets",
+        ],
+    },
+    {
+        category: "Machine Learning & Data",
+        items: [
+            "NumPy",
+            "pandas",
+            "scikit-learn",
+            "PyTorch",
+            "Matplotlib",
+        ],
+    },
+    {
+        category: "Engineering Practices",
+        items: [
+            "Scrum",
+            "Unit Testing",
+            "Integration Testing",
+            "System Design",
         ],
     },
 ];
