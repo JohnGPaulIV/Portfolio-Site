@@ -13,7 +13,7 @@ const socials = [
     { href: PROFILE.github, label: "Github", Icon: SiGithub },
     { href: PROFILE.linkedin, label: "LinkedIn", Icon: Linkedin },
     { href: `mailto:${PROFILE.email}`, label: "Email", Icon: Mail },
-    { href: PROFILE.x, label: "Instagram", Icon: SiInstagram }
+    { href: PROFILE.instagram, label: "Instagram", Icon: SiInstagram }
     // { href: PROFILE.x, label: "X / Twitter", Icon: SiX },
 ];
 
@@ -23,7 +23,7 @@ export function Contact() {
             <div className="mx-auto max-w-5xl">
                 <SectionHeading index="06" title="Let's build something together." />
 
-                <div className="grid gap-8 md:grid-cols-[minmax(0,1fr)_320px]">
+                <div className="grid gap-8 md:grid-cols-[minmax(0,1fr)_450px]">
                     <Reveal>
                         <ContactForm />
                     </Reveal>
@@ -35,13 +35,14 @@ export function Contact() {
                                     Direct
                                 </p>
                                 <a
-                                    href={`mailto${PROFILE.email}`}
+                                    href={`mailto:${PROFILE.email}`}
                                     className="mt-2 block truncate text-sm text-foreground hover:text-primary"
                                 >
                                     {PROFILE.email}
                                 </a>
                                 <p className="mt-4 text-sm text-muted-foreground">
-                                    Open to internships and full-time positions.
+                                    Currently seeking full-time software engineering opportunities, with a particular
+                                    interest in full-stack development, backend engineering, and systems programming.
                                 </p>
                             </div>
 

@@ -2,11 +2,12 @@
 import { useEffect, useState } from "react";
 import { motion } from "motion/react";
 
-import { ArrowDown, Download, Mail } from "lucide-react";
+import { ArrowDown, Clock, Download, Mail } from "lucide-react";
 import { SiGithub, SiInstagram, SiX } from "@icons-pack/react-simple-icons";
 import { Linkedin } from "@/components/ui/icons";
 
 import { PROFILE } from "./data";
+import Link from "next/link";
 
 
 function useTypewriter(words: string[]) {
@@ -66,11 +67,16 @@ export function Hero() {
                     initial={{ opacity: 0, y: 16 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+                    className={`flex gap-4`}
                 >
                     <span className={"inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 font-mono text-xs text-primary"}>
                         <span className={"size-1.5 rounded-full bg-primary"} />
-                        James Madison University · Class of 2026
+                        JMU · Class of 2026
                     </span>
+                    <Link href="#contact" className={`inline-flex items-center gap-2 rounded-full px-3 py-1 font-mono text-sm text-ok`}>
+                        <Clock className="size-4.5 stroke-ok" />
+                        Open to full-time opportunities
+                    </Link>
                 </motion.div>
                 <motion.h1
                     initial={{ opacity: 0, y: 24 }}

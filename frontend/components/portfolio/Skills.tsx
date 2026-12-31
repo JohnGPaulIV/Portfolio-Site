@@ -22,7 +22,7 @@ export function Skills() {
                             <Reveal key={group.category} delay={gi * 0.08}>
                                 <div className="group h-full rounded-3xl border border-border bg-surface p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-(--shadow-card)">
                                     <div className="flex items-center gap-3 ">
-                                        <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-primary/1- text-primary transition-transform duration-300 group-hover:scale-110">
+                                        <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary transition-transform duration-300 group-hover:scale-110">
                                             <Icon className="size-5" />
                                         </span>
                                         <h3 className="truncate text-lg font-semibold">

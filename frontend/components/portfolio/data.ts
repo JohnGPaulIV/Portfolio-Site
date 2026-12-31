@@ -11,6 +11,8 @@ import CDNS from "@/public/CDNS.jpg"
 import CompNumCalc from "@/public/headshot.jpeg"
 import Daubert from "@/public/Daubert.jpg";
 
+import JMU from "@/public/JMU.jpeg";
+
 // import CompNumCalc from "@/public/CompNumCalc.jpg";
 
 export const PROFILE = {
@@ -18,9 +20,9 @@ export const PROFILE = {
     shortName: "John Paul",
 
     roles: [
-        "Computer Science Student",
+        "Computer Science Graduate",
         "Co-Founder & Full-Stack Engineer",
-        "Backend-Focused Software Engineer",
+        "Backend Software Engineer",
         "Systems & Network Programmer",
     ],
 
@@ -257,6 +259,7 @@ export const PROJECTS = [
 
 export const TIMELINE = [
     {
+        id: "daubert",
         period: "2026 - Present",
         title: "Co-Founder & Full-Stack Engineer",
         org: "Daubert",
@@ -271,18 +274,41 @@ export const TIMELINE = [
     },
 
     {
-        period: "Expected Dec. 2026",
+        id: "jmu-education",
+        period: "Graduated Dec. 2026",
         title: "B.S. in Computer Science",
         org: "James Madison University",
         kind: "Education",
 
-        points: [
-            "Relevant coursework: Software Engineering, Data Structures & Algorithms, Computer Systems, Database Systems, Web Development, Data Analytics.",
-            "Honors: President's List and Dean's List.",
+        logo: JMU,
+        distinction: "Graduated with Honors",
+
+        achievements: [
+            "Graduated with honors",
+            "President's List",
+            "Dean's List",
         ],
+
+        coursework: [
+            "Operating Systems",
+            "Machine Learning",
+            "Algorithms",
+            "Software Engineering",
+            "Computer Systems",
+            "Database Systems",
+            "Programming Languages",
+            "Computer Networking",
+        ],
+
+        points: [],
+        // [
+        //     "Relevant coursework: Software Engineering, Data Structures & Algorithms, Computer Systems, Database Systems, Web Development, Data Analytics.",
+        //     "Honors: President's List and Dean's List.",
+        // ],
     },
 
     {
+        id: "jsarg-education",
         period: "May 2023",
         title: "A.A. in Social Sciences",
         org: "J. Sargeant Reynolds Community College",
