@@ -12,6 +12,7 @@ import CompNumCalc from "@/public/headshot.jpeg"
 import Daubert from "@/public/Daubert.jpg";
 
 import JMU from "@/public/JMU.jpeg";
+import { Award, GraduationCap, Medal, Trophy } from "lucide-react"
 
 // import CompNumCalc from "@/public/CompNumCalc.jpg";
 
@@ -36,7 +37,7 @@ export const PROFILE = {
     // Keep this only if you actually use it professionally.
     x: "https://x.com/jgp.dev",
 
-    resume: "/John_Paul_Resume_Grad.pdf",
+    resume: "/Full-Stack_Resume.pdf",
     location: "Harrisonburg, VA",
 };
 
@@ -473,3 +474,39 @@ export const TIMELINE = [
 //         ],
 //     },
 // ];
+
+export const AWARDS = [
+    {
+        id: "graduation-honors",
+        title: "Graduated with Honors",
+        caption: "James Madison University",
+        dates: [
+            "December 2026",
+        ],
+        icon: GraduationCap,
+    },
+    {
+        id: "presidents-list",
+        title: "President's List",
+        caption: "James Madison University",
+        dates: [
+            "Fall 2024",
+        ],
+        icon: Trophy,
+    },
+    {
+        id: "deans-list",
+        title: "Dean's List",
+        caption: "James Madison University",
+        dates: [
+            "Spring 2025",
+            "Fall 2025",
+        ],
+        icon: Medal,
+    },
+    // {
+    //     icon: GraduationCap,
+    //     title: "B.S. Computer Science",
+    //     caption: "December 2026",
+    // },
+];

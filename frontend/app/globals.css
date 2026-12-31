@@ -49,6 +49,8 @@ html {
   --sidebar-ring: oklch(0.82 0.15 178);
 
   --ok: oklch(85.855% 0.24019 141.476);
+  --golden: oklch(0.82 0.13 85);
+  --golden-glow: oklch(0.82 0.13 85 / 0.08);
   /* oklch(83.455% 0.25794 141.58); */
   /* oklch(67.817% 0.22431 141.909); */
 
@@ -106,6 +108,7 @@ html {
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-ok: var(--ok);
+  --color-golden: var(--golden);
   --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;

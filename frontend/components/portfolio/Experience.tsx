@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
-import { TIMELINE } from "./data";
-import { Reveal, SectionHeading } from "@/components/portfolio/Reveal";
+import { AWARDS, TIMELINE } from "./data";
+import { Reveal, SectionHeading, SubHeading } from "@/components/portfolio/Reveal";
 
 import { Award } from "lucide-react";
 
@@ -276,6 +276,42 @@ export function Experience() {
                         </Reveal>);
                     })}
                 </div>
+            </div>
+            <SubHeading
+                title="Awards & Achievements"
+            />
+
+            <div className={`mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2`}>
+                {AWARDS.map((award, i) => {
+                    const Icon = award.icon;
+                    const dates = award.dates.join(", ");
+                    return (
+                        <Reveal
+                            key={award.title}
+                            delay={i * 0.08}
+                        >
+                            <div className={`group relative flex h-full flex-col gap-4 rounded-2xl border border-border bg-surface p-6 transition-all duration-300 hover:-translate-y-1 hover:border-golden/40 hover:shadow-[0_0_24px_var(--golden-glow)]`}>
+                                <div className={`flex size-12 items-center justify-center rounded-xl border border-golden/20 bg-golden/10 transition-transform duration-300 group-hover:scale-110`}>
+                                    <Icon className={`size-6 text-golden`} />
+                                </div>
+
+                                <div className={`flex flex-col gap-1`}>
+                                    <h3 className={`text-lg font-semibold tracking-tight text-foreground`}>
+                                        {award.title}
+                                    </h3>
+
+                                    <p className={`text-sm text-muted-foreground`}>
+                                        {award.caption}
+                                    </p>
+                                </div>
+
+                                <div className={`text-xs text-muted-foreground`}>
+                                    {dates}
+                                </div>
+                            </div>
+                        </Reveal>
+                    )
+                })}
             </div>
         </section>
     );

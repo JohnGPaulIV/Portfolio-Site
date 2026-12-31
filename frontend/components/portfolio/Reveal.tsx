@@ -47,3 +47,28 @@ export function SectionHeading({
         </Reveal>
     )
 }
+
+export function SubHeading({
+    title,
+    kicker,
+}: {
+    title: string;
+    kicker?: string;
+}) {
+    return (
+        <Reveal>
+            <div className={`mb-6`}>
+                <div className="flex items-center gap-4">
+                    <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
+                        {title}
+                    </h2>
+                    <span className="hidden h-px flex-1 bg-linear-to-r from-border to-transparent sm:block" />
+                </div>
+
+                {kicker && (
+                    <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">{kicker}</p>
+                )}
+            </div>
+        </Reveal>
+    );
+}
